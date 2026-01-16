@@ -51,3 +51,16 @@ def main() -> null
     show("Hello World!\n);
 }
 ```
+
+We may run our example like this:
+
+```console
+$ rune build hello_world.ru -lstd
+./a.out
+Hello World!
+```
+
+> [!NOTE]
+> You need to define a `main` function for the program routine.
+
+Next you might want to start the [Introduction Tour](./introduction) to get acquainted with the language.
