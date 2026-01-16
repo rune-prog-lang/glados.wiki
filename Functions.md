@@ -94,6 +94,7 @@ somewhere
     // forward declaration of Rune functions from other files
     def length(s: string) -> u64;
 }
+```
 
 ---
 
