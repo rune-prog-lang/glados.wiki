@@ -77,14 +77,14 @@ show(100_000);
 
 Numbers of the same numerical value are considered equal regarding the equality operator `==`.
 
-```ru
+```ts
 show(1 == 1);     // true
 show(1.0 == 2.0); // false
 ```
 
 Besides the equality operator, there are also comparison operators. They determine the relationship between two values.
 
-```ru
+```ts
 show(2 > 1);  // true
 show(1 >= 1); // true
 show(2 < 1);  // false
@@ -93,7 +93,7 @@ show(2 <= 1); // false
 
 The universal comparison operator is `<=>`. It compares its operand and returns a value that is either zero (both operands are equal), a positive value (the first operand is bigger), or a negative value (the second operand is bigger). It combines the behavior of all other comparison operators.
 
-```ru
+```ts
 show(1 <=> 1); // 0
 show(2 <=> 1); // 1
 show(1 <=> 2); // -1
@@ -105,7 +105,7 @@ show(1 <=> 2); // -1
 
 Basic arithmetic operations can be performed with operators. Most operators are *binary* (i.e. two operands), and written in infix notation (i.e. between the operands). Some operators are *unary* (i.e. one operand), and written in prefix notation (i.e. before the operand). The value of the expression is the result of the operation.
 
-```ru
+```ts
 show(1 +  1); // 2        (addition)
 show(1 -  1); // 0        (subtraction)
 show(2 *  3); // 6        (multiplication)
@@ -125,7 +125,7 @@ In math, there are several rules, like multiplication and division taking preced
 
 A tool to structure operations are parentheses. An operator expression in parentheses always takes precedence over external operators.
 
-```ru
+```ts
 show(4 + 5 * 2);   // 14
 show((4 + 5) * 2); // 18
 ```
