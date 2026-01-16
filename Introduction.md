@@ -19,8 +19,21 @@ show(x + y);    // semicolon as a terminator
 
 ### Implicit vs. Explicit Returns
 
-Rune follows the "last expression in the return value" philosophy. In any function or block, if the final line does
+Rune follows the "last expression is the value" philosophy. In any function or block, if the final line does not end with a semicolon, it is treated as the **implicit return value** of that block. This reduces boilerplate and makes code more readable.
 
+However, for early exits or traditional logic flow, the `return` keyword can be used followed by an expression and a semicolon to immediately halt execution and return a value.
+
+```ts
+def add(a: any, b: any) -> any
+{
+    a + b // return value
+}
+
+def mul(a: any, b: any) -> any
+{
+    return a + b; // return statement
+}
+```
 
 ---
 
