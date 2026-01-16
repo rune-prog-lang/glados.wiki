@@ -79,7 +79,6 @@ As a mid-level language, Rune provides direct access to memory addresses.
 | Type | Size | Description |
 | :--- | :--- | :--- |
 | `*any` | 8 bytes | Generic untyped pointer (equivalent to `void*` in C) |
-| `*T` | 8 bytes | Typed pointer to a type `T` (e.g., `*i32`) |
 | `null` | 0 bytes | Constant representing a zero/empty pointer address |
 | `any` | Variable | Special type used in variadic functions or generic contexts |
 
