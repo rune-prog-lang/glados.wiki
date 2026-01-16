@@ -52,11 +52,9 @@ somewhere { def show(value: i32) -> i32; }
 def main() -> null
 {
     a: i32 = 69;
-
     show(a);
 
     a = 42;
-
     show(a);
 }
 ```
