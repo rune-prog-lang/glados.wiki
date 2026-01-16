@@ -32,6 +32,8 @@ As a typical convention, upper-case letters are avoided and names are written in
 > [!NOTE]
 > The kind of variable this lesson discusses is called *local variables*. Other kinds will be introduced later.
 
+---
+
 ## Type
 
 The type of a variable is automatically inferred by the compiler. In the above example, it's `string`.
@@ -89,6 +91,8 @@ As a mid-level language, Rune provides direct access to memory addresses.
 | **Array** | `[]any` | A collection of elements of type `any` (e.g., `[]string`) |
 | **Variadic** | `...any` | A special type for functions accepting multiple arguments |
 
+---
+
 ## Reassigning a Value
 
 A variable can be reassigned with a different value:
@@ -105,3 +109,12 @@ def main() -> null
     show(a);
 }
 ```
+
+---
+
+## Maths
+
+### Numeric types
+
+The two most common number types are `i32` and `f32`. The number in the name denotes the size in bits: `i32` is a `32-bit` integer type.
+
