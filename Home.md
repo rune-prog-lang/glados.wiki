@@ -37,7 +37,7 @@ Options:
   -l<name>              Link with library
 ```
 
-More details about using the compiler can be found on our [compiler manual](./compiler)
+More details about using the compiler can be found on our [Compiler Manual](./compiler)
 
 ## Hello Rune
 
