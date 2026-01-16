@@ -82,6 +82,13 @@ As a mid-level language, Rune provides direct access to memory addresses.
 | `null` | 0 bytes | Constant representing a zero/empty pointer address |
 | `any` | Variable | Special type used in variadic functions or generic contexts |
 
+### Arrays in Rune can be passed as slices or fixed references
+
+| Type | Syntax | Description |
+| :--- | :--- | :--- |
+| **Array** | `[]T` | A collection of elements of type `T` (e.g., `[]string`) |
+| **Variadic** | `...any` | A special type for functions accepting multiple arguments |
+
 ## Reassigning a Value
 
 A variable can be reassigned with a different value:
