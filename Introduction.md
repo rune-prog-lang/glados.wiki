@@ -4,7 +4,7 @@ This course is targeted at novice Rune programmers and conveys a basic understan
 
 ---
 
-# Statements
+## Statements
 
 In Rune, the distinction between **statements** and **expressions** is designed for both clarity and conciseness, drawing inspiration from modern expression-based language while retaining C-style structure.
 
