@@ -29,22 +29,23 @@ show("The answer is: ", 42, '\n');
 This function is overloaded to output various primitive types to the standard output.
 ```ts
 export def show(v: string) -> i32;
-export def show(v: i8)    -> i32;
-export def show(v: i16)   -> i32;
-export def show(v: i32)   -> i32;
-export def show(v: i64)   -> i32;
-export def show(v: u8)    -> i32;
-export def show(v: u16)   -> i32;
-export def show(v: u32)   -> i32;
-export def show(v: u64)   -> i32;
-export def show(v: f32)   -> i32;
-export def show(v: f64)   -> i32;
-export def show(v: bool)  -> i32;
-export def show(v: char)  -> i32;
-export def show(v: *any)  -> i32;
+export def show(v: i8)     -> i32;
+export def show(v: i16)    -> i32;
+export def show(v: i32)    -> i32;
+export def show(v: i64)    -> i32;
+export def show(v: u8)     -> i32;
+export def show(v: u16)    -> i32;
+export def show(v: u32)    -> i32;
+export def show(v: u64)    -> i32;
+export def show(v: f32)    -> i32;
+export def show(v: f64)    -> i32;
+export def show(v: bool)   -> i32;
+export def show(v: char)   -> i32;
+export def show(v: *any)   -> i32;
 ```
 
 ### show (variadic)
+
 Prints a variable number of arguments of any type to `stdout`.
 ```ts
 export def show(args: ...&any) -> i32;
@@ -63,7 +64,9 @@ if not pointer {
 ```
 
 ### error
+
 This function is overloaded to output various primitive types to the standard error stream.
+
 ```ts
 export def error(v: string) -> null;
 export def error(v: i8)     -> null;
