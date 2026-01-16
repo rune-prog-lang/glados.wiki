@@ -32,6 +32,104 @@ As a typical convention, upper-case letters are avoided and names are written in
 > [!NOTE]
 > The kind of variable this lesson discusses is called *local variables*. Other kinds will be introduced later.
 
+## Reassigning a Value
+
+A variable can be reassigned with a different value:
+
+```ru
+somewhere { def show(value: i32) -> i32; }
+
+def main() -> null
+{
+    a: i32 = 69;
+    show(a);
+
+    a = 42;
+    show(a);
+}
+```
+
+---
+
+## Math
+
+### Numeric types
+
+The two most common number types are `i32` and `f32`. The number in the name denotes the size in bits: `i32` is a `32-bit` integer type.
+
+- An integer literal is written as a series of on or more base-10 digits (`0-9`) without leading zeros. The default type is `i32`.
+
+- A floating-point literal is written as a series of two or more base-10 digits (`0-9`) with a point (`.`) somewhere in the middle, indicating the decimal point. The default type is `f32`.
+
+All numeric types allow underscores at any place in the middle. This is useful to write large numbers in a more readable way: `10000` can be written as `100_000`.
+
+```ru
+show(1);
+show(1.0);
+show(100_000);
+```
+
+---
+
+## Arithmetic
+
+### Equality and Comparison
+
+Numbers of the same numerical value are considered equal regarding the equality operator `==`.
+
+```ru
+show(1 == 1);     // true
+show(1.0 == 2.0); // false
+```
+
+Besides the equality operator, there are also comparison operators. They determine the relationship between two values.
+
+```ru
+show(2 > 1);  // true
+show(1 >= 1); // true
+show(2 < 1);  // false
+show(2 <= 1); // false
+```
+
+The universal comparison operator is `<=>`. It compares its operand and returns a value that is either zero (both operands are equal), a positive value (the first operand is bigger), or a negative value (the second operand is bigger). It combines the behavior of all other comparison operators.
+
+```ru
+show(1 <=> 1); // 0
+show(2 <=> 1); // 1
+show(1 <=> 2); // -1
+```
+
+---
+
+## Operators
+
+Basic arithmetic operations can be performed with operators. Most operators are *binary* (i.e. two operands), and written in infix notation (i.e. between the operands). Some operators are *unary* (i.e. one operand), and written in prefix notation (i.e. before the operand). The value of the expression is the result of the operation.
+
+```ru
+show(1 +  1); // 2        (addition)
+show(1 -  1); // 0        (subtraction)
+show(2 *  3); // 6        (multiplication)
+show(2 ** 4); // 16       (exponentiation)
+show(2 / 3);  // 0.666666 (division)
+show(3 % 2);  // 1        (modulus)
+show(-1);     // -1       (negation)
+```
+
+The division `/` operator always returns a `float` value.
+An operation between `integer` and `float` operands always returns a float value.
+Otherwise, the type is usually the type of the first operand.
+
+### Precedence
+
+In math, there are several rules, like multiplication and division taking precedence over addition and subtraction. Rune operators implement these precedence rules.
+
+A tool to structure operations are parentheses. An operator expression in parentheses always takes precedence over external operators.
+
+```ru
+show(4 + 5 * 2);   // 14
+show((4 + 5) * 2); // 18
+```
+
 ---
 
 ## Type
@@ -92,29 +190,3 @@ As a mid-level language, Rune provides direct access to memory addresses.
 | **Variadic** | `...any` | A special type for functions accepting multiple arguments |
 
 ---
-
-## Reassigning a Value
-
-A variable can be reassigned with a different value:
-
-```ru
-somewhere { def show(value: i32) -> i32; }
-
-def main() -> null
-{
-    a: i32 = 69;
-    show(a);
-
-    a = 42;
-    show(a);
-}
-```
-
----
-
-## Maths
-
-### Numeric types
-
-The two most common number types are `i32` and `f32`. The number in the name denotes the size in bits: `i32` is a `32-bit` integer type.
-
