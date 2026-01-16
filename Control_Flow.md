@@ -105,3 +105,134 @@ As a mid-level language, Rune provides direct access to memory addresses.
 
 # Control Flow
 
+Controlling the flow of a program means taking different paths based on conditions. Up until now, every program in this tutorial has been a sequential series of expressions. Now this is going to change.
+
+A conditional clause puts a branch of code behind a gate that only opens `if` + `{` the condition is met.
+
+In the most basic form, it consists of a keyword if followed by an expression serving as the condition. The condition is met when the return value of the expression is truthy. All subsequent expressions are part of the branch until it closes with the token `}`.
+
+```ru
+a = 43;
+b = 24;
+
+if a + b == 67
+{
+    show("six seveennn!!!\n");
+}
+else
+{
+    show("not fun...\n");
+}
+```
+
+> [!NOTE]
+> You can of course do more complex expressions with boolean algebra
+
+The `else` branch only executes if neither of the previous condition is met. It can always be omitted tough.
+
+---
+
+# Loops
+
+This section introduces the basics of repeated execution of code.
+
+Rune provides three primary ways to repeat execution: `loop` for manual control, `for-in` for collection iteration, and `for-to` for numerical ranges.
+
+## The `loop` statement
+
+The `loop` keyword creates an infinite loop. It is the most low-level looping construct, ideal for event loops, state machines, or scenarios where the exit condition is complex.
+
+```ts
+i = 0;
+
+loop
+{
+    i += 1;
+    
+    if i > 10
+    {
+        stop; // exit the loop
+    }
+
+    if i % 2 == 0
+    {
+        next; // skip to the next iteration
+    }
+
+    show(i);
+}
+```
+
+## The `for ... in` loop
+
+The `for-in` loop is a high-level abstraction use to iterate over collections such as **arrays**, **strings** and **pointers**.
+
+```ts
+numbers = [10, 20, 30, 40];
+
+for val in numbers
+{
+    show(val); // show 10 20 30 40
+}
+
+str = "Rune";
+
+for c in str 
+{
+   show(c); // prints 'R', 'u', 'n', 'e'
+}
+```
+
+---
+
+## The `for ... to` loop
+
+The `for-to` loop is used for numerical ranges. It serves as the idiomatic replacement for the traditional C-Style `while i != n`.
+
+```ts
+total = 0;
+
+for i = 1 to 10
+{
+    total += i;
+    ++i;
+}
+show(total);
+```
+
+### Negative ranges
+
+Rune handles descending ranges or negative steps based on the initial and target values:
+
+```ts
+for i = 0 to -50
+{
+    --i;
+}
+```
+
+---
+
+## Loop Control
+
+Rune use specific keywords to control the flow of execution within any loop:
+
+
+| Keyword | Description | Equivalent in C/Java |
+| :--- | :--- | :--- |
+| `stop` | Immediately terminates the loop. | `break` |
+| `next` | Skips the rest of the current iteration and starts the next one. | `continue` |
+
+### Nested Loops
+
+`stop` and `next` always refer to the innermost loop in which they are called.
+
+```ts
+for i = 1 to 5 {
+    loop {
+        if check_condition() {
+            stop; // Stops the 'loop', stays inside the 'for'
+        }
+    }
+}
+```
