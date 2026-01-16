@@ -73,6 +73,15 @@ Text in Rune is handled through single characters and null-terminated strings.
 | `char` | 1 byte | Single ASCII/UTF-8 byte character (e.g., `'A'`) |
 | `string` | 8 bytes | Pointer to a null-terminated sequence of `char` |
 
+### 4. Memory and Pointer Types
+As a mid-level language, Rune provides direct access to memory addresses.
+
+| Type | Size | Description |
+| :--- | :--- | :--- |
+| `*any` | 8 bytes | Generic untyped pointer (equivalent to `void*` in C) |
+| `*T` | 8 bytes | Typed pointer to a type `T` (e.g., `*i32`) |
+| `null` | 0 bytes | Constant representing a zero/empty pointer address |
+| `any` | Variable | Special type used in variadic functions or generic contexts |
 
 ## Reassigning a Value
 
