@@ -108,3 +108,7 @@ export def public_api() -> bool
     true
 }
 ```
+
+---
+
+Next: [Structs](./Structs)
