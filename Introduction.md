@@ -4,6 +4,26 @@ This course is targeted at novice Rune programmers and conveys a basic understan
 
 ---
 
+## Statements
+
+In Rune, the distinction between **statements** and **expressions** is designed for both clarity and conciseness, drawing inspiration from modern expression-based language while retaining C-style structure.
+
+### Semicolons and Separators
+
+The semicolon `;` acts as a statement separator. While Rune's compiler is smart enough to infer the end of a statement in many contexts, using `;` allows you to sequence multiple operations on a single line or clarify complex logic blocks.
+
+```ts
+x = 10; y = 20; // multiple statements on one line
+show(x + y);    // semicolon as a terminator
+```
+
+### Implicit vs. Explicit Returns
+
+Rune follows the "last expression in the return value" philosophy. In any function or block, if the final line does
+
+
+---
+
 ## Variables
 
 To store a value and re-use it later, it can be assigned to a variable.
