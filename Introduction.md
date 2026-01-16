@@ -42,7 +42,7 @@ message1: string = "Hello, Rune!\n";
 message2: *char  = "Hello, Rune!\n";
 ```
 
-### 1. Integer types
+### Integer types
 
 | Type | Size | Range | Description |
 | :--- | :--- | :--- | :--- |
@@ -55,7 +55,7 @@ message2: *char  = "Hello, Rune!\n";
 | `u32` | 4 bytes | 0 to 4,294,967,295 | Unsigned 32-bit integer |
 | `u64` | 8 bytes | 0 to 1.84e19 | Unsigned 64-bit integer |
 
-### 2. Floating-Point Types
+### Floating-Point Types
 
 Rune follows the [IEEE 754 standard](https://en.wikipedia.org/wiki/IEEE_754) for floating-point arithmetic.
 
@@ -64,7 +64,7 @@ Rune follows the [IEEE 754 standard](https://en.wikipedia.org/wiki/IEEE_754) for
 | `f32` | 4 bytes | ~7 decimal digits | Single-precision float |
 | `f64` | 8 bytes | ~15-17 decimal digits | Double-precision float |
 
-### 3. Logic and Text Types
+### Logic and Text Types
 Text in Rune is handled through single characters and null-terminated strings.
 
 | Type | Size | Description |
@@ -73,7 +73,7 @@ Text in Rune is handled through single characters and null-terminated strings.
 | `char` | 1 byte | Single ASCII/UTF-8 byte character (e.g., `'A'`) |
 | `string` | 8 bytes | Pointer to a null-terminated sequence of `char` |
 
-### 4. Memory and Pointer Types
+### Memory and Pointer Types
 As a mid-level language, Rune provides direct access to memory addresses.
 
 | Type | Size | Description |
