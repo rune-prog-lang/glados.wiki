@@ -2,8 +2,6 @@
 
 This page provides a comprehensive guide to the Rune compiler CLI. The compiler is designed to be fast and modular, offering various output stages from Intermediate Representation (IR) to final binaries.
 
----
-
 ## Usage
 
 To use the Rune compiler, use the following syntax in your terminal:
