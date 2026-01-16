@@ -165,4 +165,53 @@ show((4 + 5) * 2); // 18
 
 ---
 
+## Comments
+
+In Rune, comments are used to explain complex logic, provide context for the compiler, or generate documentation for public APIs. They are completely ignored during compilation and have zero impact on the final binary size or performance.
+
+### Single-Line Comments
+
+Single-line comments start with `//`. Everything from the double-slashes to the end of the line is treated as a comment.
+
+```ts
+// this is a global configuration value
+max_connections = 100; 
+
+x = 5; // you can also place comments at the end of a line
+```
+
+### Multi-Line (Block) Comments
+
+Multi-line comments are delimited by `/*` and `*/`. They are ideal for longer explanations or for temporarily disabling large sections of code ("commenting out").
+
+```ts
+/*
+ * The following algorithm calculates the string length 
+ * using SWAR (SIMD Within A Register) techniques 
+ * to process 8 bytes at a time for maximum throughput.
+ */
+def length(s: string) -> u64
+{
+    // ...
+}
+```
+
+### Documentation Comments
+
+By convention, Rune uses a specific style of block comments (`/** ... */`) to document public functions and structures. These are typically placed immediately above an `export` declaration to describe the purpose, parameters, and return values.
+
+```ts
+/**
+ * @brief Safely reads an entire file from a path
+ * @param path The absolute or relative path to the file
+ * @return The file content as a null-terminated string
+ */
+export def read_all(path: string) ~> string
+{
+    // ...
+}
+```
+
+---
+
 Next: [Control Flow](./Control_Flow)
