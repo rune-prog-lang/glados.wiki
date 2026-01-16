@@ -111,4 +111,4 @@ export def public_api() -> bool
 
 ---
 
-Next: [Structs](./Structs)
+Next: [Type Cast](./Type_Cast)
