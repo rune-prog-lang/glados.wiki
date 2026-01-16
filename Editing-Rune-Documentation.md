@@ -10,7 +10,7 @@ Most languages force a choice:
 
 ## Getting started
 
-First, let's make sure to [install the compiler](./install) so that we may try all the examples listed in this wiki.
+First, let's make sure to [Install the compiler](./Install) so that we may try all the examples listed in this wiki.
 
 Once installed, the Rune compiler should be available as `rune` command.
 
@@ -63,4 +63,4 @@ Hello World!
 > [!NOTE]
 > You need to define a `main` function for the program routine.
 
-Next you might want to start the [Introduction Tour](./introduction) to get acquainted with the language.
+Next you might want to start the [Introduction Tour](./Introduction) to get acquainted with the language.
