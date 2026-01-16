@@ -94,3 +94,16 @@ somewhere
     // forward declaration of Rune functions from other files
     def length(s: string) -> u64;
 }
+
+---
+
+## Exporting Functions
+
+By default, functions are private to their module. To make a function accessible from other files, use the `export` keyword.
+
+```ru
+export def public_api() -> bool
+{
+    true
+}
+```
