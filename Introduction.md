@@ -86,7 +86,7 @@ As a mid-level language, Rune provides direct access to memory addresses.
 
 | Type | Syntax | Description |
 | :--- | :--- | :--- |
-| **Array** | `[]T` | A collection of elements of type `T` (e.g., `[]string`) |
+| **Array** | `[]any` | A collection of elements of type `any` (e.g., `[]string`) |
 | **Variadic** | `...any` | A special type for functions accepting multiple arguments |
 
 ## Reassigning a Value
